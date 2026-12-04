@@ -1,7 +1,7 @@
 replicaCount: 1
 image:
   repository: ghcr.io/veronicarsfranca/ufla-shop
-  tag: sha-45e081d
+  tag: "sha-f9504daf2917ce8e81e18f45cf160cae699ba01a"
   pullPolicy: IfNotPresent
 service:
   type: ClusterIP
